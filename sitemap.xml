@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+    <!-- ================== MAIN PAGES ================== -->
+
+    <url>
+        <loc>https://webkoit.com/</loc>
+        <lastmod>2025-08-24</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>1.0</priority>
+    </url>
+
+    <url>
+        <loc>https://webkoit.com/home</loc>
+        <lastmod>2025-08-24</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.9</priority>
+    </url>
+
+    <url>
+        <loc>https://webkoit.com/about</loc>
+        <lastmod>2025-08-24</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <url>
+        <loc>https://webkoit.com/contact</loc>
+        <lastmod>2025-08-24</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <!-- ================== SERVICES ================== -->
+
+    <url>
+        <loc>https://webkoit.com/design-websites</loc>
+        <lastmod>2025-08-24</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <url>
+        <loc>https://webkoit.com/google-services</loc>
+        <lastmod>2025-08-24</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <url>
+        <loc>https://webkoit.com/integrated-solutions</loc>
+        <lastmod>2025-08-24</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <url>
+        <loc>https://webkoit.com/maintenance-support</loc>
+        <lastmod>2025-08-24</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <url>
+        <loc>https://webkoit.com/search-optimization</loc>
+        <lastmod>2025-08-24</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <url>
+        <loc>https://webkoit.com/web-hosting</loc>
+        <lastmod>2025-08-24</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <url>
+        <loc>https://webkoit.com/ad-management</loc>
+        <lastmod>2025-08-24</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+
+    <!-- ================== BLOG ================== -->
+
+    <url>
+        <loc>https://webkoit.com/blog</loc>
+        <lastmod>2025-08-28</lastmod>
+        <changefreq>weekly</changefreq>
+            <priority>1.0</priority>
+    </url>
+
+    <url>
+        <loc>https://webkoit.com/blog/blog1</loc>
+        <lastmod>2025-08-24</lastmod>
+        <changefreq>monthly</changefreq>
+            <priority>1.0</priority>
+    </url>
+
+    <url>
+        <loc>https://webkoit.com/blog/blog2</loc>
+        <lastmod>2025-08-24</lastmod>
+        <changefreq>monthly</changefreq>
+            <priority>1.0</priority>
+    </url>
+
+    <url>
+        <loc>https://webkoit.com/blog/blog3</loc>
+        <lastmod>2025-08-28</lastmod>
+        <changefreq>monthly</changefreq>
+            <priority>1.0</priority>
+    </url>
+
+    <url>
+        <loc>https://webkoit.com/blog/blog4</loc>
+        <lastmod>2025-08-28</lastmod>
+        <changefreq>monthly</changefreq>
+            <priority>1.0</priority>
+    </url>
+
+    <url>
+            <loc>https://webkoit.com/blog/blog5</loc>
+            <lastmod>2025-12-20</lastmod>
+            <changefreq>monthly</changefreq>
+            <priority>1.0</priority>
+    </url>
+
+    <!-- ================== PORTFOLIO ================== -->
+
+    <url>
+        <loc>https://webkoit.com/portfolio</loc>
+        <lastmod>2025-08-24</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <url>
+        <loc>https://webkoit.com/project</loc>
+        <lastmod>2025-08-24</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+
+    <url>
+        <loc>https://webkoit.com/project/flightajo</loc>
+        <lastmod>2025-08-24</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+
+    <url>
+        <loc>https://webkoit.com/project/graniteartists</loc>
+        <lastmod>2025-08-24</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+
+    <url>
+        <loc>https://webkoit.com/project/jplaw</loc>
+        <lastmod>2025-08-24</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+
+    <url>
+        <loc>https://webkoit.com/project/mulabbitours</loc>
+        <lastmod>2025-08-24</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+
+    <url>
+        <loc>https://webkoit.com/project/71est</loc>
+        <lastmod>2025-08-24</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+
+    <!-- ================== OTHER ================== -->
+
+    <url>
+        <loc>https://webkoit.com/faq</loc>
+        <lastmod>2025-08-24</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>0.5</priority>
+    </url>
+
+    <url>
+        <loc>https://webkoit.com/terms-conditions</loc>
+        <lastmod>2025-08-24</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>0.2</priority>
+    </url>
+
+    <url>
+        <loc>https://webkoit.com/privacy-policy</loc>
+        <lastmod>2025-08-24</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>0.2</priority>
+    </url>
+
+</urlset>

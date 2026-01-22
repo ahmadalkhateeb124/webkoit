@@ -1,0 +1,5 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://webkoit.com/sitemap_index.xml
+
